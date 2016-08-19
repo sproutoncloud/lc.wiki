@@ -33,7 +33,7 @@ Here are few examples.
 [1,3,5,6], 0 → 0
 
 
-![Image of Yaktocat](https://octodex.github.com/images/yaktocat.png)
+![Image of Insert](https://raw.githubusercontent.com/wiki/sproutoncloud/lc/images/35-e-search-insert-position.png)
 
 
 For the target equals to nums[mid], it is a regular binary search. But there are cases where target numbers do not exist in the array. Let me explain a bit more in the picture. From the picture above, the initial state of final iteration shows that low, high and mid are pointing to the same node. There might be two cases, either insert node before the previous mid node (# 5), or insert node after the previous mid node (#5). But what’s the return index? Notice that the “high index” is always before “low index” at the end state, i.e., low = high + 1. so low index is the right place to insert the target node.
